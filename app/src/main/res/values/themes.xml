@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema claro también en modo noche para mantener el mismo aspecto -->
+    <style name="Base.Theme.Reserva_talleres" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primario</item>
+        <item name="colorSecondary">@color/primario</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+
+    <style name="Theme.Reserva_talleres" parent="Base.Theme.Reserva_talleres" />
+</resources>

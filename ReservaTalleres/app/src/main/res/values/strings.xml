@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">ReservaTalleres</string>
+
+    <!-- Activity 1 -->
+    <string name="paso1">Paso 1 de 3 · Datos personales</string>
+    <string name="datos_alumno">Datos del alumno</string>
+    <string name="nombre">Nombre completo</string>
+    <string name="hint_nombre">Ej: Laura García</string>
+    <string name="correo">Correo electrónico</string>
+    <string name="hint_correo">Ej: laura@ejemplo.com</string>
+    <string name="telefono">Teléfono de contacto</string>
+    <string name="hint_telefono">Ej: 612345678</string>
+    <string name="preferencias">Preferencias de comunicación</string>
+    <string name="notificaciones">Recibir notificaciones de la academia</string>
+    <string name="informacion">Deseo recibir información sobre próximos talleres</string>
+    <string name="continuar">Continuar</string>
+    <string name="limpiar">Limpiar</string>
+
+    <!-- Activity 2 -->
+    <string name="paso2">Paso 2 de 3 · Configuración de la reserva</string>
+    <string name="taller">Taller</string>
+    <string name="modalidad">Modalidad</string>
+    <string name="presencial">Presencial</string>
+    <string name="online">Online</string>
+    <string name="servicios">Servicios adicionales</string>
+    <string name="material">Necesito material para el taller</string>
+    <string name="certificado">Quiero recibir un certificado</string>
+    <string name="plazas">Número de plazas (1-10)</string>
+    <string name="hint_plazas">1-10</string>
+    <string name="fecha_hora">Fecha y hora</string>
+    <string name="fecha">Fecha de asistencia</string>
+    <string name="hora">Hora (formato 24 h)</string>
+    <string name="condiciones_titulo">Condiciones</string>
+    <string name="condiciones">Acepto las condiciones de inscripción</string>
+    <string name="anterior">Anterior</string>
+    <string name="revisar">Revisar reserva</string>
+
+    <!-- Activity 3 -->
+    <string name="paso3">Paso 3 de 3 · Resumen de la reserva</string>
+    <string name="bloque_personales">DATOS PERSONALES</string>
+    <string name="bloque_reserva">DATOS DE LA RESERVA</string>
+    <string name="lbl_nombre">Nombre:</string>
+    <string name="lbl_correo">Correo:</string>
+    <string name="lbl_telefono">Teléfono:</string>
+    <string name="lbl_notificaciones">Notificaciones:</string>
+    <string name="lbl_informacion">Información de talleres:</string>
+    <string name="lbl_taller">Taller:</string>
+    <string name="lbl_modalidad">Modalidad:</string>
+    <string name="lbl_plazas">Plazas:</string>
+    <string name="lbl_material">Material:</string>
+    <string name="lbl_certificado">Certificado:</string>
+    <string name="lbl_fecha">Fecha:</string>
+    <string name="lbl_hora">Hora:</string>
+    <string name="volver">Volver</string>
+    <string name="enviar">Enviar reserva</string>
+
+    <string-array name="talleres">
+        <item>Selecciona un taller</item>
+        <item>Programación Android</item>
+        <item>Diseño gráfico</item>
+        <item>Fotografía</item>
+        <item>Robótica</item>
+    </string-array>
+</resources>

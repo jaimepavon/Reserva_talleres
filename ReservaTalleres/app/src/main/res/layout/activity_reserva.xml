@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activity 2: Configuración de la reserva -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/svReserva"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/llReserva"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            style="@style/Cabecera"
+            android:text="@string/app_name" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:text="@string/paso2" />
+
+        <!-- A. Selección del taller -->
+        <LinearLayout style="@style/Seccion">
+
+            <TextView
+                style="@style/TituloSeccion"
+                android:text="@string/taller" />
+
+            <Spinner
+                android:id="@+id/spTaller"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/talleres"
+                android:minHeight="48dp" />
+        </LinearLayout>
+
+        <!-- B. Modalidad -->
+        <LinearLayout style="@style/Seccion">
+
+            <TextView
+                style="@style/TituloSeccion"
+                android:text="@string/modalidad" />
+
+            <RadioGroup
+                android:id="@+id/rgModalidad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rbPresencial"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/presencial"
+                    android:textSize="16sp" />
+
+                <RadioButton
+                    android:id="@+id/rbOnline"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/online"
+                    android:textSize="16sp" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- C. Servicios adicionales + D. Número de plazas -->
+        <LinearLayout style="@style/Seccion">
+
+            <TextView
+                style="@style/TituloSeccion"
+                android:text="@string/servicios" />
+
+            <CheckBox
+                android:id="@+id/cbMaterial"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/material"
+                android:textSize="16sp" />
+
+            <CheckBox
+                android:id="@+id/cbCertificado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/certificado"
+                android:textSize="16sp" />
+
+            <!-- Fila horizontal con layout_weight: etiqueta + campo numérico -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:text="@string/plazas"
+                    android:textColor="@color/texto"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/etPlazas"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:hint="@string/hint_plazas"
+                    android:importantForAutofill="no"
+                    android:inputType="number"
+                    android:maxLength="2"
+                    android:minHeight="48dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- E. Fecha y hora -->
+        <LinearLayout style="@style/Seccion">
+
+            <TextView
+                style="@style/TituloSeccion"
+                android:text="@string/fecha_hora" />
+
+            <TextView
+                style="@style/Etiqueta"
+                android:text="@string/fecha" />
+
+            <DatePicker
+                android:id="@+id/dpFecha"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:calendarViewShown="false"
+                android:datePickerMode="spinner" />
+
+            <TextView
+                style="@style/Etiqueta"
+                android:text="@string/hora" />
+
+            <TimePicker
+                android:id="@+id/tpHora"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:timePickerMode="spinner" />
+        </LinearLayout>
+
+        <!-- F. Condiciones de inscripción -->
+        <LinearLayout style="@style/Seccion">
+
+            <TextView
+                style="@style/TituloSeccion"
+                android:text="@string/condiciones_titulo" />
+
+            <CheckBox
+                android:id="@+id/cbCondiciones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/condiciones"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <!-- G. Navegación -->
+        <LinearLayout style="@style/FilaBotones">
+
+            <Button
+                android:id="@+id/btnAnterior"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/anterior" />
+
+            <Button
+                android:id="@+id/btnLimpiar"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="@string/limpiar" />
+
+            <Button
+                android:id="@+id/btnRevisar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/revisar" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

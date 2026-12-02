@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activity 3: Resumen y envío -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/svResumen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/llResumen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            style="@style/Cabecera"
+            android:text="@string/app_name" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:text="@string/paso3" />
+
+        <!-- Bloque 1: DATOS PERSONALES -->
+        <LinearLayout style="@style/Seccion">
+
+            <TextView
+                style="@style/TituloSeccion"
+                android:text="@string/bloque_personales" />
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_nombre" />
+                <TextView
+                    android:id="@+id/tvNombre"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_correo" />
+                <TextView
+                    android:id="@+id/tvCorreo"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_telefono" />
+                <TextView
+                    android:id="@+id/tvTelefono"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_notificaciones" />
+                <TextView
+                    android:id="@+id/tvNotificaciones"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_informacion" />
+                <TextView
+                    android:id="@+id/tvInformacion"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Bloque 2: DATOS DE LA RESERVA -->
+        <LinearLayout style="@style/Seccion">
+
+            <TextView
+                style="@style/TituloSeccion"
+                android:text="@string/bloque_reserva" />
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_taller" />
+                <TextView
+                    android:id="@+id/tvTaller"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_modalidad" />
+                <TextView
+                    android:id="@+id/tvModalidad"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_plazas" />
+                <TextView
+                    android:id="@+id/tvPlazas"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_material" />
+                <TextView
+                    android:id="@+id/tvMaterial"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_certificado" />
+                <TextView
+                    android:id="@+id/tvCertificado"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_fecha" />
+                <TextView
+                    android:id="@+id/tvFecha"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaResumen">
+                <TextView
+                    style="@style/EtiquetaResumen"
+                    android:text="@string/lbl_hora" />
+                <TextView
+                    android:id="@+id/tvHora"
+                    style="@style/ValorResumen" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Botones -->
+        <LinearLayout style="@style/FilaBotones">
+
+            <Button
+                android:id="@+id/btnVolver"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="@string/volver" />
+
+            <Button
+                android:id="@+id/btnEnviar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="@string/enviar" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
